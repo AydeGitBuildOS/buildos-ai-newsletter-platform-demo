@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth color transitions for theme switching */
+@layer base {
+  * {
+    @apply transition-colors duration-200;
+  }
+
+  /* Disable transitions on initial load to prevent flash */
+  .no-transitions * {
+    transition: none !important;
+  }
+}
